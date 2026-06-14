@@ -1,0 +1,16 @@
+opencv-python
+mediapipe
+numpy
+scikit-learn
+skl2onnx
+onnxruntime
+fastapi
+uvicorn
+websockets
+python-dotenv
+pydantic-settings
+pydantic
+pyttsx3
+gTTS
+playsound==1.2.2
+Pillow

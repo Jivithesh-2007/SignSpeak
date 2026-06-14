@@ -1,0 +1,8 @@
+{
+  "name": "SignSpeak",
+  "description": "Real-Time Indian Sign Language (ISL) Translator using machine learning, MediaPipe, and text-to-speech.",
+  "requestFramePermissions": [
+    "camera"
+  ],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
